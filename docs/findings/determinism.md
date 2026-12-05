@@ -14,7 +14,7 @@ legitimate stand-in for the live substrate rather than an approximation of it.
 
 ## Against a substrate it had never seen, 2026-10-20
 
-`(2026-10-20, 2a997be+wt, n/a, gemini-3.5-flash-lite built then revalidated
+`(2026-10-20, db15425+wt, n/a, gemini-3.5-flash-lite built then revalidated
 under gemini-4-argon)`
 
 ```
